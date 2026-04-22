@@ -1,0 +1,6 @@
+- Không push trực tiếp vào master
+- Phải tạo nhánh khác để code, ví dụ: thanhpham/code1
+- Phải pull request
+- Lấy code về: git clone https://github.com/ThanhPhammmm/RestaurantManagement
+- Mỗi khi có người push code mới lên nhánh master, phải reset --hard origin/master(rất nguy hiểm)
+- Lấy code mới về: git pull
